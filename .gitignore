@@ -1,0 +1,14 @@
+# Private working files
+/.private/
+
+# Local agent configuration
+.agents/
+.codex/
+AGENTS.md
+AGENTS.local.md
+AGENTS.override.md
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
