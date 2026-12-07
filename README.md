@@ -1,6 +1,6 @@
 # IPTV Channel Logos
 
-Reusable channel logos for IPTV playlists and program guides. The [`flat/`](flat/) directory contains wide PNGs with transparent backgrounds for genres, decades, music, and other themed channels. The artwork was made with generative AI.
+Reusable channel logos for IPTV playlists and program guides. Each style directory (currently just `flat/`) contains wide PNGs with transparent backgrounds for genres, decades, music, and other themed channels.
 
 <p>
   <img src="flat/horror.png" alt="Horror channel logo" width="200">
@@ -8,7 +8,11 @@ Reusable channel logos for IPTV playlists and program guides. The [`flat/`](flat
   <img src="flat/classic-tv.png" alt="Classic TV channel logo" width="200">
 </p>
 
-## Use in an M3U playlist
+## Use with IPTV software
+
+IPTV software such as [Moirai](https://moirai.tv), [ErsatzTV](https://ersatztv.org/), [Tunarr](https://tunarr.com/), or similar can use this directly. Select the file in the channel's configuration to upload it at let the software serve it in its generated M3U playlist.
+
+## Use in a manual M3U playlist
 
 Host the PNG at a URL your IPTV player can reach and set that URL as the channel's `tvg-logo`. Replace both example URLs with your logo and stream URLs. [Kodi IPTV Simple documentation](https://github.com/kodi-pvr/pvr.iptvsimple#supported-m3u-and-xmltv-elements)
 
