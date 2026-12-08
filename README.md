@@ -8,6 +8,12 @@ Reusable channel logos for IPTV playlists and program guides. Each style directo
   <img src="flat/classic-tv.png" alt="Classic TV channel logo" width="200">
 </p>
 
+These are designed to work on a variety of client app backgrounds, including white, Channels DVR purple, Jellyfin blue, Plex graphite, and black.
+
+<p>
+  <img src="logo-preview.png" alt="Preview of logos on various backgrounds" width="600">
+</p>
+
 ## Use with IPTV software
 
 IPTV software such as [Moirai](https://moirai.tv), [ErsatzTV](https://ersatztv.org/), [Tunarr](https://tunarr.com/), or similar can use this directly. Select the file in the channel's configuration to upload it at let the software serve it in its generated M3U playlist.
